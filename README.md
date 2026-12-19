@@ -1,63 +1,60 @@
 # Manoj D
 
-**Applied AI & Systems Engineer** • Building measured, verifiable AI systems and developer infrastructure.
+**AI Systems, Document Intelligence & Agent Verification Engineer**  
+Chennai, India (Remote Worldwide · EU / UK / US overlap) · Available for full-time remote & technical trials
 
-[LinkedIn](https://www.linkedin.com/in/manojdevarajulu/) • [Portfolio](https://manojdevarajulu.cc) • [X (Twitter)](https://x.com/ManojDevarajulu) • [GitHub](https://github.com/ManojDevarajulu)
-
----
-
-### Focus & Engineering Principles
-
-I design and build autonomous agent pipelines, document intelligence engines, and developer infrastructure focused on **reliability, deterministic verification, and measurable performance**.
-
-* **Deterministic Verification over Blind Trust:** Pairing probabilistic LLM generation with sandboxed formal validators (Python AST execution, Luhn check algorithms, clinical taxonomy constraints) to eliminate mathematical and logical hallucinations.
-* **Empirical Benchmarks over Intuition:** Evaluating retrieval and agent architectures against established industry benchmarks (FinanceBench, FHIR R4 conformance, RRF ablation studies).
-* **Zero-Bloat Architecture:** Prioritizing in-memory algorithms, pure Python AST traversal, and lightweight data structures before introducing heavy distributed database daemons.
+[Portfolio (manojdevarajulu.cc)](https://manojdevarajulu.cc) · [LinkedIn](https://www.linkedin.com/in/manojdevarajulu/) · [Email](mailto:manojdevarajuluad2020@gmail.com) · [X (@ManojDevarajulu)](https://x.com/ManojDevarajulu)
 
 ---
 
-### Upstream Open Source Contributions
+### Experience & Research Focus
 
-* **[Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)** (35k+ ⭐)
-  - [PR #6738](https://github.com/Mintplex-Labs/anything-llm/pull/6738) *(Merged)*: Resolved prompt compressor crash on skipped history records during conversion.
-  - [PR #6726](https://github.com/Mintplex-Labs/anything-llm/pull/6726) *(Merged)*: Added token limit warning handling for LLM streaming responses.
-
----
-
-### Featured Systems
-
-#### [Ledger AI](https://github.com/ManojDevarajulu/Ledger-AI)
-*Audit-Grade Financial RAG Engine & Deterministic SEC 10-K Analysis Terminal*
-- Eliminates financial hallucinations across corporate filings by pairing table-aware structural chunking with a deterministic Python AST math engine (`decimal.Decimal`).
-- **Live Ingestion:** Directly streams and parses real Form 10-Ks from SEC EDGAR over HTTPS with fair-access rate limiting and content-addressable disk caching.
-- **Empirical Results:** Increases Answer Accuracy from **5.0% to 90.0%** and Evidence Recall@1 to **90.0%** across 20 FinanceBench corporate disclosures.
-- **Stack:** Python, FastAPI, NumPy, Rank-BM25, SEC EDGAR API, Python AST, Vanilla JS/CSS.
-
-#### [Intake AI](https://github.com/ManojDevarajulu/IntakeAI)
-*Clinical Document IDP Engine & Calibrated Clinician Review Terminal*
-- Production-grade Intelligent Document Processing (IDP) pipeline for ambulatory medical referrals and facsimile forms with distribution-free conformal risk control.
-- **Deterministic Clinical Invariants:** Enforces closed-form verification—CMS 10-digit NPI Luhn check digit formula, CMS ICD-10-CM active taxonomy registry, and timeline chronology.
-- **Pluggable Architecture:** Works 100% offline with zero API keys via native hardware-accelerated Windows OCR / Tesseract, or seamlessly plugs into Gemini 2.5 Flash, GPT-4o, or local Ollama.
-- **Interoperability:** Auto-accepts verified records into standard **HL7 FHIR R4 US Core** bundles; routes ambiguous fields to a split-pane clinician adjudication workstation with interactive SVG bounding boxes.
-- **Stack:** Python, FastAPI, Pydantic v2, Windows Native OCR, Conformal Risk Routing, HL7 FHIR R4, Docker.
-
-#### [CrashProof](https://github.com/ManojDevarajulu/CrashProof)
-*Deterministic Fault-Injection Harness & Invariant Verifier for LLM Agents*
-- Eliminates duplicate customer refunds, phantom return labels, and race conditions in autonomous agent workflows under simulated crashes, network retries, and timeouts.
-- **Empirical Results:** Tested across 1,000 deterministic execution seeds; hardened runtime achieved 0 invariant violations vs. 747 violations in naive unhardened agent loops.
-- **Stack:** Python, Abstract Syntax Trees (AST), Deterministic Event Simulator, React Trace Viewer.
-
-#### [Sentinel](https://github.com/ManojDevarajulu/Sentinel)
-*Codebase AST Visualizer & Native Claude Code Blast-Radius Skill*
-- Static code intelligence engine and native Claude Code Agent Skill mapping multi-language codebases into deterministic dependency graphs with zero cloud daemons or database setup.
-- **Blast-Radius Recall:** Traces multi-hop upstream cascading impact in < 50ms via in-memory reverse-BFS, flagging CRITICAL, WARNING, and SAFE risk tiers.
-- **Archify-Grade Visualizer:** Generates standalone single-file interactive SVG visualizers with glowing blast-radius paths and 1-click Mermaid export.
-- **Stack:** Python 3.10+, AST Parsing, Directed Graph Engine, Reverse BFS, Claude Code Skill.
+- **Software Engineer @ Infinite Computer Solutions** *(Oct 2024 – Present)*: Architected **Zen AI**, a HIPAA enterprise OCR + LLM pipeline cutting processing turnaround by **~90%** and saving **~400 hours/month**; validated 10+ ETL pipelines (SSIS to Azure Data Factory) and automated claims test suites.
+- **Tech Lead @ Cura** *(Jul 2026 – Present · Part-time)*: Led a 4-person engineering team building an EU healthcare SaaS platform end-to-end (`Next.js`, `FastAPI`, `PostgreSQL`/`pgvector`) under **GDPR** and **EU AI Act** auditability rules.
+- **Mercial Fellow (Razvan Sacara Stream)** *(2026 – Present)*: Frontier AI evaluations, deterministic agent harnesses, and safety engineering.
 
 ---
 
-### Technical Toolkit
+### Merged Upstream Open-Source Contributions
 
-* **AI & Retrieval:** Retrieval-Augmented Generation (RAG), Hybrid Search (BM25 + Dense RRF), Neuro-Symbolic Agent Architectures, Conformal Risk Routing, Abstract Syntax Trees (AST).
-* **Backend & Systems:** Python 3.12+, FastAPI, Pydantic v2, PostgreSQL, NumPy, REST APIs, Asynchronous I/O.
-* **Domain Standards & Interoperability:** SEC EDGAR (HTML/XBRL), HL7 FHIR R4, JSON Schema, Docker, Git.
+- **[UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai)** *(UK AI Safety Institute)* — [PR #6227](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6227) *(Merged)*: Fixed tool call termination and preserved `content_filter` stop reason handling in OpenAI Responses integration.
+- **[pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF)** — [PR #5209](https://github.com/pymupdf/PyMuPDF/pull/5209) & [PR #5210](https://github.com/pymupdf/PyMuPDF/pull/5210) *(Merged)*: Preserved zero-width characters and ligatures in table cell extraction, and fixed `lines_strict` detection on opaque matching fill+stroke rects.
+- **[Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)** *(35k+ stars)* — [PR #6726](https://github.com/Mintplex-Labs/anything-llm/pull/6726), [PR #6738](https://github.com/Mintplex-Labs/anything-llm/pull/6738), [PR #6859](https://github.com/Mintplex-Labs/anything-llm/pull/6859) *(Merged)*: Streaming token-limit notices, prompt-compressor skip-record crash fix, and responsive markdown tables.
+
+---
+
+### Featured Systems (Proof of Work)
+
+#### [Ledger-AI](https://github.com/ManojDevarajulu/Ledger-AI) — *Audit-Grade SEC 10-K RAG & Python AST Verifier*
+- Replaces autoregressive LLM mental math with table-aware structural chunking, BM25 + dense RRF retrieval, and a sandboxed Python AST formula engine (`decimal.Decimal`).
+- **Benchmark:** On 20 curated **FinanceBench** questions across 7 10-K filings, answer accuracy jumped from **5.0% to 90.0%** and calculation error dropped from **93.8% to 12.5%** with **100%** calibrated refusal precision.
+
+#### [IntakeAI](https://github.com/ManojDevarajulu/IntakeAI) — *Clinical Document IDP & Deterministic Validator*
+- Extracts and verifies messy clinical faxes and referrals using pluggable Vision LLMs / zero-key local OCR plus closed-form verifiers (10-digit CMS NPI Luhn checksum, ICD-10-CM taxonomy, date chronology), exporting validated **HL7 FHIR R4 US Core** bundles.
+- **Benchmark:** Caught **100% of injected corruptions** across 20 synthetic cohorts vs **0%** for baseline regex extractors.
+
+#### [CrashProof](https://github.com/ManojDevarajulu/CrashProof) — *Fault-Injection Harness for Transactional Agents* · [Interactive Demo](https://manojdevarajulu.github.io/CrashProof/)
+- Deterministic simulation harness testing whether autonomous tool-calling agents keep money-moving actions (refunds, shipping labels) idempotent across timeouts, network drops, and retries.
+- **Benchmark:** Across 1,000 seeded runs, invariant violations dropped from **747** (naive) and **631** (keys alone) to **0** with bit-exact replay from seed.
+
+#### [PocketAgent](https://github.com/ManojDevarajulu/PocketAgent) — *Autonomous On-Device Android Agent (v0.2.0 APK)* · [Architecture Post-Mortem](https://manojdevarajulu.substack.com/p/building-an-on-device-autonomous)
+- Standalone Kotlin Android app driving apps natively through a floating overlay bubble and Android `AccessibilityService` gestures with zero PC, zero ADB, zero root, and Android Keystore AES-256 GCM encryption.
+
+#### [Governor](https://github.com/ManojDevarajulu/Governor) — *Stop-Instruction Persistence Benchmark (Inspect AI Ready)*
+- Evaluates boundary decay over long multi-turn agent trajectories inside a bit-deterministic POSIX sandbox across 720 episodes, cutting Boundary Violation Rate from **67.4%** to **11.0%** at **0.0%** false positives.
+
+#### [Sentinel](https://github.com/ManojDevarajulu/Sentinel) — *Zero-Dependency Codebase Blast-Radius & AST Visualizer* · [Live App](https://sentinel-teal-two.vercel.app)
+- Statically parses Python and JS/TS repos into dependency graphs in `<50ms` to score git diffs (`CRITICAL / WARNING / SAFE`) and ships as an interactive visualizer + Claude Code skill.
+
+---
+
+### Citizen Astronomy & Scientific ML
+
+- **[White-Dwarf-Debris](https://github.com/ManojDevarajulu/White-Dwarf-Debris):** Vets 302 deep-fade white dwarf candidates narrowed from **234,958 Gaia DR4 stars** across SIMBAD, VSX, Gaia, and independent ZTF light curves.
+- **[GravityLens (GravLens-MMA)](https://github.com/ManojDevarajulu/GravityLens):** Heterogeneous Graph Neural Network (HGNN) + spatial GLADE+ crossmatching to rank binary neutron star merger host galaxies for telescope scheduling.
+
+---
+
+### Core Stack
+
+`Python` · `TypeScript` · `Kotlin` · `SQL` · `FastAPI` · `Next.js` · `React` · `PostgreSQL / pgvector` · `PyTorch` · `Inspect AI` · `LangGraph` · `Docker` · `Azure Data Factory` · `HIPAA / GDPR / EU AI Act / HL7 FHIR R4`
