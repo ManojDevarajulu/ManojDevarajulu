@@ -32,6 +32,13 @@ I design and build autonomous agent pipelines, document intelligence engines, an
 
 ### Featured Systems
 
+#### [Veil](https://github.com/ManojDevarajulu/Veil)
+*Local-First Clinical Note De-identification Workbench & Server-Enforced Review Gate*
+- Removes direct and contextual patient identifiers 100% locally (`127.0.0.1`, zero egress, disabled access logs) by uniting Presidio + spaCy rules with a local clinical NER model (`OpenMed-PII-ClinicalE5-Small-33M-v1`).
+- **US & EU Policies + Server Gate:** Supports HIPAA Safe Harbor and EU GDPR rewrites (`[NAME_1]` tagging, age banding, 100% eponym preservation like `"Parkinson's disease"`); `POST /api/export` returns `409 Conflict` until every ambiguous item (`<0.80` score, detector disagreement, 5+ digit numbers) is resolved.
+- **Empirical Results:** Across 200 held-back synthetic notes (3,100 identifiers, CPU-only), achieved **91.3% US identifier recall** (**90.1%** overall, **90.8%** precision; **97.1%** recall on dev layouts) escalating `3.21` items/note.
+- **Stack:** Python 3.13, FastAPI, Presidio, spaCy, HuggingFace Transformers, React 19, TypeScript, Vite, Docker.
+
 #### [Pocket Agent](https://github.com/ManojDevarajulu/PocketAgent)
 *Autonomous On-Device Android AI Agent via Native Accessibility Overlays*
 - Engineered a standalone open-source Android agent (**v0.2.0 APK**) operating mobile apps autonomously through a floating overlay bubble with zero PC, no ADB, no root, and no cloud backend.
@@ -53,14 +60,6 @@ I design and build autonomous agent pipelines, document intelligence engines, an
 - **Pluggable Architecture:** Works 100% offline with zero API keys via native hardware-accelerated Windows OCR / Tesseract, or seamlessly plugs into Gemini 2.5 Flash, GPT-4o, or local Ollama.
 - **Interoperability:** Auto-accepts verified records into standard **HL7 FHIR R4 US Core** bundles; routes ambiguous fields to a split-pane clinician adjudication workstation with interactive SVG bounding boxes.
 - **Stack:** Python, FastAPI, Pydantic v2, Windows Native OCR, Conformal Risk Routing, HL7 FHIR R4, Docker.
-
-#### [Veil](https://github.com/ManojDevarajulu/Veil)
-*Local-First Clinical Note De-identification Workbench & Server-Enforced Review Gate*
-- Removes patient and contextual identifiers from English clinical notes 100% locally (`127.0.0.1`) by uniting Presidio/spaCy pattern rules with an offline clinical transformer NER model (`OpenMed-PII-ClinicalE5-Small-33M-v1`).
-- **Server-Enforced Review Gate:** Escalates low-confidence (`< 0.80`) NER spans, detector disagreements, and unmatched digit sequences (`>= 5` digits) to a keyboard-driven React workbench; rejects `/api/export` (`409 Conflict`) until every item is resolved.
-- **Zero-Egress & XSS Hardening:** Runs offline with strict CSP (`script-src 'self'`), build-time stripping of raw-HTML sinks and literal URLs from the compiled React bundle, Unicode code-point offset alignment, and metadata-only `veil-audit.json` exports under US (Safe Harbor) and EU (GDPR) policies.
-- **Empirical Results:** Improves identifier recall across 200 held-back synthetic layouts from **72.5%** (rules) and **75.0%** (NER model) to **90.1%** combined (**91.3%** US kinds, **97.1%** on development layouts) with **100.0%** clinical eponym preservation (`"Parkinson's disease"`).
-- **Stack:** Python 3.13, FastAPI, Pydantic, Presidio Analyzer, spaCy, OpenMed/Transformers, React 19, TypeScript, Vite, Docker.
 
 #### [CrashProof](https://github.com/ManojDevarajulu/CrashProof) • [Live Demo](https://manojdevarajulu.github.io/CrashProof/)
 *Deterministic Fault-Injection Harness & Invariant Verifier for LLM Agents*
@@ -99,6 +98,6 @@ I design and build autonomous agent pipelines, document intelligence engines, an
 
 ### Technical Toolkit
 
-* **AI & Retrieval:** Retrieval-Augmented Generation (RAG), Hybrid Search (BM25 + Dense RRF), Neuro-Symbolic Agent Architectures, UK AISI Inspect AI, Conformal Risk Routing, PyTorch Geometric, Abstract Syntax Trees (AST).
-* **Backend & Systems:** Python 3.12+, TypeScript, Kotlin, FastAPI, Next.js, React, Pydantic v2, PostgreSQL (`pgvector`, `pgSphere`), NumPy, Android `AccessibilityService`, Asynchronous I/O.
+* **AI & Retrieval:** Retrieval-Augmented Generation (RAG), Hybrid Search (BM25 + Dense RRF), Clinical NLP & PII De-identification (`Presidio`, `spaCy`, local transformers), UK AISI Inspect AI, Conformal Risk Routing, PyTorch Geometric, Abstract Syntax Trees (AST).
+* **Backend & Systems:** Python 3.13+, TypeScript, Kotlin, FastAPI, Next.js, React 19, Pydantic v2, PostgreSQL (`pgvector`, `pgSphere`), NumPy, Android `AccessibilityService`, Asynchronous I/O.
 * **Domain Standards & Interoperability:** SEC EDGAR (HTML/XBRL), HL7 FHIR R4, HIPAA / GDPR / EU AI Act, JSON Schema, Docker, Git.
