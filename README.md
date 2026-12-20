@@ -54,6 +54,14 @@ I design and build autonomous agent pipelines, document intelligence engines, an
 - **Interoperability:** Auto-accepts verified records into standard **HL7 FHIR R4 US Core** bundles; routes ambiguous fields to a split-pane clinician adjudication workstation with interactive SVG bounding boxes.
 - **Stack:** Python, FastAPI, Pydantic v2, Windows Native OCR, Conformal Risk Routing, HL7 FHIR R4, Docker.
 
+#### [Veil](https://github.com/ManojDevarajulu/Veil)
+*Local-First Clinical Note De-identification Workbench & Server-Enforced Review Gate*
+- Removes patient and contextual identifiers from English clinical notes 100% locally (`127.0.0.1`) by uniting Presidio/spaCy pattern rules with an offline clinical transformer NER model (`OpenMed-PII-ClinicalE5-Small-33M-v1`).
+- **Server-Enforced Review Gate:** Escalates low-confidence (`< 0.80`) NER spans, detector disagreements, and unmatched digit sequences (`>= 5` digits) to a keyboard-driven React workbench; rejects `/api/export` (`409 Conflict`) until every item is resolved.
+- **Zero-Egress & XSS Hardening:** Runs offline with strict CSP (`script-src 'self'`), build-time stripping of raw-HTML sinks and literal URLs from the compiled React bundle, Unicode code-point offset alignment, and metadata-only `veil-audit.json` exports under US (Safe Harbor) and EU (GDPR) policies.
+- **Empirical Results:** Improves identifier recall across 200 held-back synthetic layouts from **72.5%** (rules) and **75.0%** (NER model) to **90.1%** combined (**91.3%** US kinds, **97.1%** on development layouts) with **100.0%** clinical eponym preservation (`"Parkinson's disease"`).
+- **Stack:** Python 3.13, FastAPI, Pydantic, Presidio Analyzer, spaCy, OpenMed/Transformers, React 19, TypeScript, Vite, Docker.
+
 #### [CrashProof](https://github.com/ManojDevarajulu/CrashProof) • [Live Demo](https://manojdevarajulu.github.io/CrashProof/)
 *Deterministic Fault-Injection Harness & Invariant Verifier for LLM Agents*
 - Eliminates duplicate customer refunds, phantom return labels, and race conditions in autonomous agent workflows under simulated crashes, network retries, and timeouts.
