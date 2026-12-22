@@ -2,7 +2,7 @@
 
 **Applied AI & Systems Engineer** • Building measured, verifiable AI systems and developer infrastructure.
 
-[Portfolio](https://manojdevarajulu.cc) • [LinkedIn](https://www.linkedin.com/in/manojdevarajulu/) • [X (Twitter)](https://x.com/ManojDevarajulu) • [Email](mailto:manojd.official@gmail.com)
+[Portfolio](https://manojdevarajulu.cc) • [LinkedIn](https://www.linkedin.com/in/manojdevarajulu/) • [X (Twitter)](https://x.com/ManojDevarajulu) • [Email](mailto:manojdevarajuluad2020@gmail.com)
 
 ---
 
