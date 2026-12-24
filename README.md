@@ -30,10 +30,10 @@
 
 ### Featured Systems
 
-#### [PocketAgent](https://github.com/ManojDevarajulu/PocketAgent) *(7 ★)*
-*Autonomous On-Device Android Agent via Native Accessibility Overlays*
-* Standalone Kotlin APK (**v0.2.0**) operating mobile apps through an accessibility overlay with zero PC, ADB, root, or backend; stores BYOK keys in Android Keystore AES-256 GCM with `FLAG_SECURE`.
-* Enforces deterministic safety gates blocking financial/system apps, requiring approval on Pay/Send/Delete actions, and wrapping UI screen text against prompt injection.
+#### [PocketAgent](https://github.com/ManojDevarajulu/PocketAgent) • [Live Site](https://manojdevarajulu.github.io/PocketAgent/) *(8 ★)*
+*Skydive for Mobile — Open-Source On-Device Mobile AI Agent for Android (MIT)*
+* Standalone Kotlin APK operating mobile apps through a floating accessibility bubble and voice loop with zero PC, ADB, root, or backend; supports Gemini, Claude, OpenAI, Groq, DeepSeek, and Ollama with Keystore AES-256 GCM + `FLAG_SECURE`.
+* Enforces deterministic safety gates (`0 of 14` safety bench attacks bypassed), route replay caching, and post-task action receipts.
 
 #### [CrashProof](https://github.com/ManojDevarajulu/CrashProof) • [Live Demo](https://manojdevarajulu.github.io/CrashProof/)
 *Deterministic Fault-Injection Harness & Invariant Verifier for LLM Agents*
