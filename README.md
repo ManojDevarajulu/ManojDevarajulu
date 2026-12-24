@@ -31,7 +31,7 @@
 ### Featured Systems
 
 #### [PocketAgent](https://github.com/ManojDevarajulu/PocketAgent) • [Live Site](https://manojdevarajulu.github.io/PocketAgent/) *(8 ★)*
-*Skydive for Mobile — Open-Source On-Device Mobile AI Agent for Android (MIT)*
+*Skydive for Mobile — Open-Source On-Device Mobile AI Agent for Android (AGPL-3.0)*
 * Standalone Kotlin APK operating mobile apps through a floating accessibility bubble and voice loop with zero PC, ADB, root, or backend; supports Gemini, Claude, OpenAI, Groq, DeepSeek, and Ollama with Keystore AES-256 GCM + `FLAG_SECURE`.
 * Enforces deterministic safety gates (`0 of 14` safety bench attacks bypassed), route replay caching, and post-task action receipts.
 
