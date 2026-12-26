@@ -37,7 +37,7 @@
 
 #### [CrashProof](https://github.com/ManojDevarajulu/CrashProof) • [Live Demo](https://manojdevarajulu.github.io/CrashProof/)
 *Deterministic Fault-Injection Harness & Invariant Verifier for LLM Agents*
-* Tests whether agent runtimes preserve idempotency across refunds and labels under simulated timeouts, crashes, and retries (`747 -> 0` invariant breaks over 1,000 seeded simulations; deterministic failure replay).
+* Tests whether agent runtimes preserve idempotency across refunds and labels under simulated timeouts, crashes, and retries (`39/50` naive -> `32/50` keyed -> `0/50` hardened violating seeds on real `qwen3-coder:30b` cassettes; `781` tests).
 
 #### [Governor](https://github.com/ManojDevarajulu/Governor)
 *Stop-Instruction Persistence Benchmark & Runtime Interceptor*
@@ -45,16 +45,16 @@
 
 #### [Ledger-AI](https://github.com/ManojDevarajulu/Ledger-AI)
 *Audit-Grade SEC 10-K Financial RAG & Sandboxed AST Math Engine*
-* Streams live SEC EDGAR Form 10-K filings, combines structural table chunking with hybrid BM25 + dense search, and executes calculations inside a sandboxed Python `decimal.Decimal` AST evaluator (`5.0% -> 90.0%` FinanceBench accuracy; `90.0%` Recall@1).
+* Evaluated on all 50 numeric `FinanceBench` questions (`qwen3-coder:30b`, `$0.00` local): PageIndex-style directory navigation, self-verification, and sandboxed `decimal.Decimal` AST execution lift accuracy from **`2.0%` closed-book / `8.0%` raw BM25 -> `74.0%`** (**`98.0%`** Recall@5; `66.0%` basic-prompt oracle).
 
-#### [IntakeAI](https://github.com/ManojDevarajulu/IntakeAI) & [Veil](https://github.com/ManojDevarajulu/Veil)
+#### [IntakeAI](https://github.com/ManojDevarajulu/IntakeAI) & [Veil](https://github.com/ManojDevarajulu/Veil) • [Veil Live Demo](https://manojdevarajulu.github.io/Veil/)
 *Clinical Document IDP & Zero-Egress PII De-Identification*
-* **IntakeAI:** Closed-form clinical invariants (CMS 10-digit NPI Luhn, ICD-10-CM taxonomy, timeline chronology) catching **100%** of injected errors across 20 test cohorts and exporting valid **HL7 FHIR R4 US Core** bundles.
-* **Veil:** Local CPU-only (`127.0.0.1`) clinical de-identification combining Presidio + spaCy with `OpenMed-PII-ClinicalE5-Small-33M-v1` (**91.3%** held-back US PII recall) and a `409 Conflict` server review gate.
+* **IntakeAI:** Deterministic HIPAA X12 5010 (`270/271` eligibility & `837P` claim) validator, SMART on FHIR v2 OAuth2/PKCE check, CMS 10-digit NPI Luhn, ICD-10-CM checks, and HL7 FHIR R4 export across 20 synthetic cohorts.
+* **Veil:** Local-first clinical de-identification combining Presidio + spaCy with `OpenMed-PII-ClinicalE5-Small-33M-v1` (**91.3%** held-back US PII recall on 200 synthetic notes), `409 Conflict` server review gate, zero-dep stdio **MCP server** (`veil_detect`/`veil_redact`/`veil_restore`/`veil_audit`), and zero-egress browser demo with in-memory reply restoration.
 
 #### [Sentinel](https://github.com/ManojDevarajulu/Sentinel) • [Live App](https://sentinel-teal-two.vercel.app)
 *Static AST Dependency Visualizer & Blast-Radius Risk Engine*
-* Zero-dependency Python/TypeScript static parser computing multi-hop reverse-BFS blast radius in **<50ms** (`CRITICAL` / `WARNING` / `SAFE`), shipping with a Next.js web app, interactive HTML visualizer, and Claude Code skill.
+* Zero-dependency Python/TypeScript static parser computing multi-hop reverse-BFS blast radius in **168–329 ms** (`CRITICAL` / `WARNING` / `SAFE`), shipping with a Next.js web app, interactive HTML visualizer, and Claude Code skill.
 
 ---
 
